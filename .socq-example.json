@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "endpointId": "youtube-search",
+  "templateVersion": "2.0.0",
+  "method": "POST",
+  "path": "/v1/youtube/search",
+  "landingPage": "https://socq.ai/apis/youtube/search",
+  "docsPage": "https://docs.socq.ai/api-manual/youtube/search",
+  "generatedFrom": "SocQAPI/socq-example-template"
+}
