@@ -7,6 +7,8 @@
 
 Search public YouTube videos by keyword with supported sort, publication-window, duration, and caption filters, returning normalized video records.
 
+> **Need a ready-made app?** [Open Social Listening](https://github.com/SocQAPI/open-social-listening) is a free, open-source social listening tool you host yourself, built on SocQ search endpoints. It tracks brand, competitor and topic mentions on Reddit, X, YouTube, TikTok, news and the web.
+
 [Try YouTube Search API](https://socq.ai/apis/youtube/search?utm_source=github&utm_medium=repository&utm_campaign=youtube-search-api)
 · [Get an API key](https://socq.ai/dashboard/api-key?utm_source=github&utm_medium=repository&utm_campaign=youtube-search-api)
 · [Documentation](https://docs.socq.ai/api-manual/youtube/search)
